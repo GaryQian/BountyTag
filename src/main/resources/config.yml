@@ -1,52 +1,49 @@
-#BountyTag Config
-#Enter the values of the items you wish to define values for in the form of "ITEMID: VALUE"
+# BountyTag configuration
+
+# Ticks between inventory recalculations (20 ticks = 1 second)
 delay: 250
 
-#Format of the numbers:
+# Decimal format for bounty values shown on name tags (e.g. "#0" or "#,##0")
 format: "#0"
 
-#Cobble
-4: 2.5
-#Coal
-263: 15
-#Iron Ore
-15: 38
-#Diamond
-264: 570
-#Gold 
-14: 250
-#Gold Ingot
-266: 310
-#Iron Ingot
-265: 70
-#Stone
-1: 8.75
-#Log
-17: 16
-#Plank
-5: 5
-#Obsidian
-49: 3000
-#Emerald
-388: 1275
-#Fish
-349: 350
-#Stone Pickaxe
-274: 7.5
-#Iron Pickaxe
-257: 210
-#Diamond Pickaxe
-278: 1650
-#Gold Pickaxe
-285: 930
-#Wood Pickaxe
-270: 15
+# Teleport players who are stuck inside certain blocks
+unstuck:
+  enabled: false
+  world: world
+  x: -54.5
+  y: 55.0
+  z: 28.5
+  blocks:
+    - STONE
+    - COAL_ORE
+    - IRON_ORE
+    - DIRT
+    - GOLD_ORE
+    - DIAMOND_ORE
+    - EMERALD_ORE
+    - OBSIDIAN
 
-#Wood Sword
-268: 100
-#Stone Sword
-272: 1000
-#Iron Sword
-267: 5000
-#Diamond Sword
-276: 10000
+# Item values keyed by Material name (https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html)
+values:
+  COBBLESTONE: 2.5
+  COAL: 15
+  IRON_ORE: 38
+  DIAMOND: 570
+  GOLD_ORE: 250
+  GOLD_INGOT: 310
+  IRON_INGOT: 70
+  STONE: 8.75
+  OAK_LOG: 16
+  OAK_PLANKS: 5
+  OBSIDIAN: 3000
+  EMERALD: 1275
+  COD: 350
+  STONE_PICKAXE: 7.5
+  IRON_PICKAXE: 210
+  DIAMOND_PICKAXE: 1650
+  GOLDEN_PICKAXE: 930
+  WOODEN_PICKAXE: 15
+  WOODEN_SWORD: 100
+  STONE_SWORD: 1000
+  IRON_SWORD: 5000
+  DIAMOND_SWORD: 10000
