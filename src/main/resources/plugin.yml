@@ -1,14 +1,24 @@
 name: BountyTag
 main: com.meloncraft.BountyTag.BountyTag
-version: 1.0
+version: '${project.version}'
+api-version: '1.21'
+description: Displays player inventory value as a bounty on their name tag.
+author: Gary Qian
 commands:
-   retag:
-      description: recalculates the value of all players
-      usage: /l
-      permission: 
-      permission-message: Test permission message
-   bounty:
-      description: Check the value of your inventory
-      usage: /bounty
-      permission: 
-      permission-message: You don't have permission to use /bounty!
+  retag:
+    description: Recalculates the bounty value for all online players.
+    usage: /retag
+    permission: bountytag.retag
+    permission-message: You do not have permission to use this command.
+  bounty:
+    description: Check the bounty value of your inventory.
+    usage: /bounty
+    permission: bountytag.bounty
+    permission-message: You do not have permission to use /bounty!
+permissions:
+  bountytag.bounty:
+    description: Allows checking your own inventory bounty.
+    default: true
+  bountytag.retag:
+    description: Allows forcing a full bounty recalculation.
+    default: op
